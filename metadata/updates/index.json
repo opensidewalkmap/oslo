@@ -65,16 +65,16 @@
     "geometry": "https://opensidewalkmap.github.io/oslo/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-27T18:31:10+00:00",
+    "updated": "2026-11-29T17:36:59+00:00",
     "node_registry": {
       "Data Fetching": "2026-11-25T21:22:46Z",
       "Versioning Data": "2026-11-22T17:51:50Z",
-      "Data Pre-Processing": "2026-11-26T18:55:38Z",
-      "Data Quality Tool": "2026-11-26T19:12:57Z",
-      "Completeness Analysis": "2026-11-26T19:19:20Z",
-      "Statistical Charts": "2026-11-26T19:19:36Z",
+      "Data Pre-Processing": "2026-11-29T17:13:31Z",
+      "Data Quality Tool": "2026-11-29T17:30:46Z",
+      "Completeness Analysis": "2026-11-29T17:36:43Z",
+      "Statistical Charts": "2026-11-29T17:36:59Z",
       "OSWM Codebase Revision": "6f811852641f5dfab29d522535556999c683d8eb",
-      "Pipeline Success": "2026-11-27T18:31:10Z",
+      "Pipeline Success": "2026-11-28T17:15:31Z",
       "Wiki check for keys": "2026-11-22T17:57:53Z"
     }
   },
@@ -98,11 +98,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-27T18:31:10+00:00",
+    "generated_at": "2026-11-29T17:36:59+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "6f811852641f5dfab29d522535556999c683d8eb",
-      "commit_date": "2026-11-10T21:33:14-03:00"
+      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
+      "commit_date": "2026-11-28T15:11:44-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -141,7 +141,7 @@
       "byte_size": 3355,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "be2a5e0e46e92f22cb7f2318fad54d7cab67130f5af5cd3f8db3412610850606"
+        "value": "579164a892873840286da8abba3bdee42a41aa84116fd9f1a0aa704e9bd74938"
       }
     },
     {
@@ -150,10 +150,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/updates/pipeline_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 353,
+      "byte_size": 367,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "d17da78146a108c85184f68a6cf564469042ae49dd6acc87be3f1df571e654fd"
+        "value": "283dc678c29d38c39fb9e41813da716f7fbc61b408e55c0d11ce3ea52d7e4a1a"
       }
     },
     {
@@ -162,10 +162,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/updates/registry.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 471,
+      "byte_size": 470,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "bd95bd29e3e6a19c39a23b7c7fcfa3bc4235ca53e2c00114495ee9f98be969b2"
+        "value": "bf69d27061a9d86f73a87c46ab1eb9fd466147b9c5310909324e854c4e19a6c9"
       }
     },
     {
@@ -177,7 +177,7 @@
       "byte_size": 231,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "652a8bd951cdec05fcf6db13bccabfdcf7c3f8bed9a8d309d1704b9d82e0681b"
+        "value": "e6028ccb2552f936aeee55047e04c47439d0c555ea35a7b5fd2e10bfe77a8901"
       }
     },
     {
@@ -189,7 +189,7 @@
       "byte_size": 93745,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "7b4e7c703cdcec1e7c340ee17298d8d6feb02c7c9cfc843fa56ca95b5876c9d7"
+        "value": "0b7d6960d0a784f9d79a66dc3241f5a86175572c839334f0ca9a4467867c3242"
       }
     },
     {
@@ -198,10 +198,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/updates/yesterday.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 726,
+      "byte_size": 1088,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a4a657fe3fec2c6fe57c50bfb2fbac3bc3d17a887d2699578e63a0bce188fab3"
+        "value": "b8d58bc1f6e8040cfaa93f1601736ce1701fd8ed0558da640204ec755ec11390"
       }
     }
   ],

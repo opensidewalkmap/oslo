@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Oslo, Norway",
-    "generated_at": "2026-11-26T19:12:34.702596+00:00",
+    "generated_at": "2026-11-29T17:30:23.462016+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -634,51 +634,51 @@
             "unknown": 264,
             "unknownPercent": 0.37,
             "invalid": 0,
-            "min": 0.010951,
-            "max": 22.297057,
-            "mean": 4.017653,
-            "median": 3.00616,
+            "min": 0.019165,
+            "max": 22.30527,
+            "mean": 4.025867,
+            "median": 3.014374,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 16209,
+                    "count": 16154,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 25512,
+                    "count": 25566,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 17537,
+                    "count": 17520,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 6224,
+                    "count": 6177,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 1939,
+                    "count": 2002,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 4240,
+                    "count": 4242,
                     "color": "#440154"
                 }
             ],
