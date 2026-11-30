@@ -1,41 +1,15 @@
 [
     {
-        "id": 192584670,
-        "user": "ETribbia",
-        "uid": 13041606,
-        "comment": "Specify whether ways are lit",
-        "created_at": "2026-11-28T15:26:43Z",
-        "changeset_changes_count": 28,
-        "oswm_changes_count": 8,
-        "changes_count": 28,
-        "additions": 0,
-        "modifications": 8,
-        "deletions": 0
-    },
-    {
-        "id": 192591912,
-        "user": "LandskapsLars",
-        "uid": 22387387,
-        "comment": "Fixing name Svigermors Allé",
-        "created_at": "2026-11-28T18:46:22Z",
-        "changeset_changes_count": 1,
-        "oswm_changes_count": 1,
-        "changes_count": 1,
-        "additions": 0,
-        "modifications": 1,
-        "deletions": 0
-    },
-    {
-        "id": 192584679,
-        "user": "ETribbia",
-        "uid": 13041606,
-        "comment": "Specify path surfaces",
-        "created_at": "2026-11-28T15:27:03Z",
-        "changeset_changes_count": 1,
-        "oswm_changes_count": 1,
-        "changes_count": 1,
-        "additions": 0,
-        "modifications": 1,
+        "id": 192628023,
+        "user": "animaux",
+        "uid": 88461,
+        "comment": "Footway and stairs connecting the end of Pans Vei with Måkeveien",
+        "created_at": "2026-11-29T17:14:29Z",
+        "changeset_changes_count": 14,
+        "oswm_changes_count": 2,
+        "changes_count": 14,
+        "additions": 2,
+        "modifications": 0,
         "deletions": 0
     }
 ]

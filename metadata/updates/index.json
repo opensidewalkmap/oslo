@@ -150,10 +150,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/updates/pipeline_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 367,
+      "byte_size": 353,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "283dc678c29d38c39fb9e41813da716f7fbc61b408e55c0d11ce3ea52d7e4a1a"
+        "value": "bc402119ca543a2c00260eaf3fc33ba8d76e19630c55d9a70ae8e8ba7cdf09bb"
       }
     },
     {
@@ -177,7 +177,7 @@
       "byte_size": 231,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e6028ccb2552f936aeee55047e04c47439d0c555ea35a7b5fd2e10bfe77a8901"
+        "value": "ae5ef0d08fbacd21abac7ca34932a6a649d9d753a49dc4921675357cdec4711d"
       }
     },
     {
@@ -189,7 +189,7 @@
       "byte_size": 93745,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "af154d910491c439895ce8ef44aac68fee9918b799ea9a8a03a82deb9fccad11"
+        "value": "ba95b115763bdf419862e003a36f9da1d7df2cae2251427d35475b987b961502"
       }
     },
     {
@@ -198,10 +198,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/updates/yesterday.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 1088,
+      "byte_size": 399,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b8d58bc1f6e8040cfaa93f1601736ce1701fd8ed0558da640204ec755ec11390"
+        "value": "aa9c8571eab663c09afb80fc676ae5d4e3332fa8cc42c5b8dc757fc5b7464aa1"
       }
     }
   ],

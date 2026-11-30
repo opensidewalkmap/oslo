@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/oslo/data/updates/pipeline_decision.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 367,
+    "byte_size": 353,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "283dc678c29d38c39fb9e41813da716f7fbc61b408e55c0d11ce3ea52d7e4a1a"
+      "value": "bc402119ca543a2c00260eaf3fc33ba8d76e19630c55d9a70ae8e8ba7cdf09bb"
     }
   },
   "links": [

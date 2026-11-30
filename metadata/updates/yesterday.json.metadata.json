@@ -82,10 +82,10 @@
     "download_url": "https://opensidewalkmap.github.io/oslo/data/updates/yesterday.json",
     "media_type": "application/json",
     "format": "JSON",
-    "byte_size": 1088,
+    "byte_size": 399,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "b8d58bc1f6e8040cfaa93f1601736ce1701fd8ed0558da640204ec755ec11390"
+      "value": "aa9c8571eab663c09afb80fc676ae5d4e3332fa8cc42c5b8dc757fc5b7464aa1"
     }
   },
   "links": [
