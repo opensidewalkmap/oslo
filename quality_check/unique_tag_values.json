@@ -1865,6 +1865,7 @@
             "Sverre Enevolds plass",
             "Humleveien",
             "Thygesons vei",
+            "Svigermors Allé",
             "Øvre Ullern terrasse",
             "Borgestadveien",
             "Selvbyggerveien",
@@ -2291,7 +2292,8 @@
             "Alunsjøveien",
             "Rosenbergveien",
             "Oppegårdgata",
-            "Priorveien"
+            "Priorveien",
+            "Pans vei"
         ],
         "operator": [
             "Oslo kommune Bymiljøetaten",

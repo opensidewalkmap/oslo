@@ -65,16 +65,16 @@
     "geometry": "https://opensidewalkmap.github.io/oslo/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-11-29T18:51:12+00:00",
+    "updated": "2026-12-02T06:56:29+00:00",
     "node_registry": {
-      "Data Fetching": "2026-11-25T21:22:46Z",
+      "Data Fetching": "2026-12-01T20:58:13Z",
       "Versioning Data": "2026-11-29T18:45:14Z",
-      "Data Pre-Processing": "2026-11-29T18:45:25Z",
-      "Data Quality Tool": "2026-11-29T18:45:44Z",
-      "Completeness Analysis": "2026-11-29T17:36:43Z",
-      "Statistical Charts": "2026-11-29T18:45:53Z",
+      "Data Pre-Processing": "2026-12-02T06:32:36Z",
+      "Data Quality Tool": "2026-12-02T06:49:46Z",
+      "Completeness Analysis": "2026-12-02T06:56:15Z",
+      "Statistical Charts": "2026-12-02T06:56:29Z",
       "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-11-29T18:27:46Z",
+      "Pipeline Success": "2026-11-30T21:44:27Z",
       "Wiki check for keys": "2026-11-29T18:51:12Z"
     }
   },
@@ -98,7 +98,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-11-29T18:51:12+00:00",
+    "generated_at": "2026-12-02T06:56:29+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
@@ -117,7 +117,7 @@
       "byte_size": 361,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "fe7c1a46cbf73f13ef2a6923e20636df8525791c415d786c711125e2e45a2117"
+        "value": "2f17dc78a5420f587253a03c4131e0c01d14906d248d3fc468a30a97e63e4464"
       }
     },
     {
@@ -141,7 +141,7 @@
       "byte_size": 3355,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "0f2254729de444fd1a52560c0027aa5621789f6ea4c5531b1a23402ccbe2762c"
+        "value": "bbafb0ab3d2da57cd875543b04055b1885f881617a4810485b9f271ee2dba58f"
       }
     },
     {
@@ -150,10 +150,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/updates/pipeline_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 353,
+      "byte_size": 376,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "bc402119ca543a2c00260eaf3fc33ba8d76e19630c55d9a70ae8e8ba7cdf09bb"
+        "value": "8235b8ca43edfee995325eb75428991ed98df1a1a0465b852c46388f0c47e408"
       }
     },
     {
@@ -165,7 +165,7 @@
       "byte_size": 470,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "e40f4b5f3d75f6de358864a9591f8aa96b193faf07b37ecc29241d7a0e2a2f26"
+        "value": "9372535700356d20f997217943d8324dce8105f93c9eb2cd54066184e27f91ff"
       }
     },
     {
@@ -174,10 +174,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/updates/watcher_decision.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 231,
+      "byte_size": 226,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "ae5ef0d08fbacd21abac7ca34932a6a649d9d753a49dc4921675357cdec4711d"
+        "value": "d2b18e8cd3855a679d050dd7585b53ed44197466e59553743d1f6ac9826e9fa3"
       }
     },
     {
@@ -189,7 +189,7 @@
       "byte_size": 93745,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "ba95b115763bdf419862e003a36f9da1d7df2cae2251427d35475b987b961502"
+        "value": "0c5db321fbe1653244b90fe06e9f9555fed55c628b0322922efae960b8c41aef"
       }
     },
     {
@@ -198,10 +198,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/updates/yesterday.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 399,
+      "byte_size": 4246,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "aa9c8571eab663c09afb80fc676ae5d4e3332fa8cc42c5b8dc757fc5b7464aa1"
+        "value": "8674022e2903e877813654096f6a706f4bb840a61e6c71cd9d76517f1f943840"
       }
     }
   ],
