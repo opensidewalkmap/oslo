@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/oslo/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-02T06:56:29+00:00",
+    "updated": "2026-12-04T18:01:52+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-01T20:58:13Z",
       "Versioning Data": "2026-11-29T18:45:14Z",
-      "Data Pre-Processing": "2026-12-02T06:32:36Z",
-      "Data Quality Tool": "2026-12-02T06:49:46Z",
-      "Completeness Analysis": "2026-12-02T06:56:15Z",
-      "Statistical Charts": "2026-12-02T06:56:29Z",
+      "Data Pre-Processing": "2026-12-04T17:29:08Z",
+      "Data Quality Tool": "2026-12-04T17:54:08Z",
+      "Completeness Analysis": "2026-12-04T18:01:30Z",
+      "Statistical Charts": "2026-12-04T18:01:52Z",
       "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-11-30T21:44:27Z",
+      "Pipeline Success": "2026-12-02T07:52:15Z",
       "Wiki check for keys": "2026-11-29T18:51:12Z"
     }
   },
@@ -102,11 +102,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-02T06:56:29+00:00",
+    "generated_at": "2026-12-04T18:01:52+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "commit_date": "2026-11-28T15:11:44-03:00"
+      "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
+      "commit_date": "2026-12-03T21:33:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -118,10 +118,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/processed/other_footways/informal_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 294757,
+      "byte_size": 294714,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "657c56450cf699dcffb27199ffaf94f5718566036d56f5e611a3daae61baea80"
+        "value": "cc59f1cfad492f6288efe3daf61a5c61bd4c001240588a850f898eb3814e43f6"
       }
     },
     {
@@ -130,10 +130,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/processed/other_footways/main_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 2890803,
+      "byte_size": 2890912,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b19d5929b9459046a437b391396ef4d15b33d419272484099adb1a9e0489f25f"
+        "value": "1a875c0fd1ae14a43a9b914aa2c7cfddd6606efbc173ac193f87457c6a08c360"
       }
     },
     {
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/processed/other_footways/pedestrian_areas.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 370371,
+      "byte_size": 370363,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "935bc230b6c17f56a934258742f85725bafea9dc002031540782d6bdfbbdc2b5"
+        "value": "9d7bf6112f6675fa40cfddef90177ab0d7f1d371b917e111417ad19314a2521a"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/processed/other_footways/potential_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 3902488,
+      "byte_size": 3904060,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b9c60285e7e9a4a0fd9fe7ae103f33a215125d2bb946efb6162d2d6cc96100bf"
+        "value": "1b713d87398de14ceec66f5698ba90b0810a6c432ec7167a75906d428d5a2490"
       }
     },
     {
@@ -166,10 +166,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/processed/other_footways/stairways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 385033,
+      "byte_size": 384065,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "7ffae18eb74db0b3e27781aad4d54109aaa7fe210607fcf5fb0acdbd47838291"
+        "value": "2338742e939ed6420d826aa536bdc926f8dd96552f460f6304d93955f2f72939"
       }
     }
   ],

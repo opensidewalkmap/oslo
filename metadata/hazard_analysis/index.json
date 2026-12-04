@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/oslo/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-02T06:56:29+00:00",
+    "updated": "2026-12-04T18:01:52+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-01T20:58:13Z",
       "Versioning Data": "2026-11-29T18:45:14Z",
-      "Data Pre-Processing": "2026-12-02T06:32:36Z",
-      "Data Quality Tool": "2026-12-02T06:49:46Z",
-      "Completeness Analysis": "2026-12-02T06:56:15Z",
-      "Statistical Charts": "2026-12-02T06:56:29Z",
+      "Data Pre-Processing": "2026-12-04T17:29:08Z",
+      "Data Quality Tool": "2026-12-04T17:54:08Z",
+      "Completeness Analysis": "2026-12-04T18:01:30Z",
+      "Statistical Charts": "2026-12-04T18:01:52Z",
       "OSWM Codebase Revision": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "Pipeline Success": "2026-11-30T21:44:27Z",
+      "Pipeline Success": "2026-12-02T07:52:15Z",
       "Wiki check for keys": "2026-11-29T18:51:12Z"
     }
   },
@@ -103,11 +103,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-02T06:56:29+00:00",
+    "generated_at": "2026-12-04T18:01:52+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "b4d81da73d73a92cbbcd57666ff484f3eb64b007",
-      "commit_date": "2026-11-28T15:11:44-03:00"
+      "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
+      "commit_date": "2026-12-03T21:33:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -242,7 +242,7 @@
       "byte_size": 3693,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a48857a71cb72dbe99124231ebd99477f4dd6ace6d14e91256c4fdeb1e46457f"
+        "value": "64abafc6d8a4bbf14fd88fe5b7b21e20aa4d2bf034acd2e4c1aeb8beb550f529"
       }
     },
     {
@@ -278,7 +278,7 @@
       "byte_size": 2084,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "fcdc040447310ffac0968edbc707d92e024b628092a597ff5a24c4b1a28b47ed"
+        "value": "6e65055dab7fec2c1ccf17bb2d48ed776015cbd8510ea9ea79a564f64cb30a2f"
       }
     },
     {
