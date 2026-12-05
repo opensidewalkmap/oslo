@@ -4,86 +4,38 @@
     <title>OSWM Watcher Changeset Activity - Oslo, Norway</title>
     <link>https://opensidewalkmap.github.io/oslo/hub/watcher/index.html</link>
     <description>OSM changeset activity monitoring and deletion watch for OpenSidewalkMap interest features in Oslo, Norway.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 19:15:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 19:26:48 GMT</lastBuildDate>
     <item>
-        <title>[Activity] OSM Changeset 192803496 by MatsR (0 additions, 5 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192803496</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192803496&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/MatsR&quot;&gt;MatsR&lt;/a&gt;&lt;/p&gt;
+        <title>[Activity] OSM Changeset 192830203 by Stfrye (0 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/192830203</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192830203&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Stfrye&quot;&gt;Stfrye&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify path surfaces&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 5&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192803496&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192803496&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192830203&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192830203&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Thu, 03 Dec 2026 15:44:38 GMT</pubDate>
-        <guid isPermaLink="false">activity_192803496</guid>
+        <pubDate>Fri, 04 Dec 2026 07:47:02 GMT</pubDate>
+        <guid isPermaLink="false">activity_192830203</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192807701 by uelv (2 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192807701</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192807701&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/uelv&quot;&gt;uelv&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; added a couple of paths&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 2&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192807701&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192807701&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Thu, 03 Dec 2026 17:31:06 GMT</pubDate>
-        <guid isPermaLink="false">activity_192807701</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192807570 by uelv (0 additions, 3 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192807570</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192807570&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/uelv&quot;&gt;uelv&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; reclassified certian service roads as residential&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 3&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192807570&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192807570&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Thu, 03 Dec 2026 17:27:32 GMT</pubDate>
-        <guid isPermaLink="false">activity_192807570</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192807616 by uelv (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192807616</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192807616&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/uelv&quot;&gt;uelv&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; service road -&amp;gt; track&lt;/p&gt;
+        <title>[Activity] OSM Changeset 192830182 by Stfrye (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/192830182</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192830182&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Stfrye&quot;&gt;Stfrye&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify road surfaces&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192807616&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192807616&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192830182&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192830182&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Thu, 03 Dec 2026 17:28:52 GMT</pubDate>
-        <guid isPermaLink="false">activity_192807616</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192803653 by MatsR (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192803653</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192803653&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/MatsR&quot;&gt;MatsR&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether combined foot- and cycleways are segregated&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192803653&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192803653&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Thu, 03 Dec 2026 15:48:56 GMT</pubDate>
-        <guid isPermaLink="false">activity_192803653</guid>
+        <pubDate>Fri, 04 Dec 2026 07:46:12 GMT</pubDate>
+        <guid isPermaLink="false">activity_192830182</guid>
     </item>
 </channel>
 </rss>
