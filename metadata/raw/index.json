@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/oslo/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-05T18:13:40+00:00",
+    "updated": "2026-12-06T17:57:04+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-04T21:21:30Z",
+      "Data Fetching": "2026-12-05T21:22:02Z",
       "Versioning Data": "2026-11-29T18:45:14Z",
-      "Data Pre-Processing": "2026-12-05T17:40:45Z",
-      "Data Quality Tool": "2026-12-05T18:06:41Z",
-      "Completeness Analysis": "2026-12-05T18:13:22Z",
-      "Statistical Charts": "2026-12-05T18:13:40Z",
+      "Data Pre-Processing": "2026-12-06T17:37:54Z",
+      "Data Quality Tool": "2026-12-06T17:50:21Z",
+      "Completeness Analysis": "2026-12-06T17:56:51Z",
+      "Statistical Charts": "2026-12-06T17:57:04Z",
       "OSWM Codebase Revision": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
-      "Pipeline Success": "2026-12-04T19:15:19Z",
+      "Pipeline Success": "2026-12-05T19:26:49Z",
       "Wiki check for keys": "2026-11-29T18:51:12Z"
     }
   },
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-05T18:13:40+00:00",
+    "generated_at": "2026-12-06T17:57:04+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "3a3b8c5f209682d66afbcf8a93372a9cb987e518",
@@ -142,10 +142,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/raw/other_footways.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 6993818,
+      "byte_size": 6993816,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "752bc487ba4db6758041db93abf9e3c01422bfe19a54f9ae724a07d5fa956c07"
+        "value": "1e6f2b29746e8e03ef62a4a7cb0793c1e7f9bb3de45bee61d5a46645ee3268de"
       }
     },
     {
@@ -154,10 +154,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/raw/sidewalks.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 1660837,
+      "byte_size": 1660834,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "8f888dae76e1879eb9f40e374d8905def55e79985fd2fc8d4e9fc3b682f3e45c"
+        "value": "a12a71d9e0f8d8621638addc0f1f1bbf28e467bc418b1f620cfc7ecb83e8e459"
       }
     }
   ],

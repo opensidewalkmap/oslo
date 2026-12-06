@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Oslo, Norway",
-    "generated_at": "2026-12-05T18:06:11.386949+00:00",
+    "generated_at": "2026-12-06T17:50:04.273017+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -277,14 +277,14 @@
                 },
                 {
                     "value": "paving_stones",
-                    "count": 510,
-                    "percent": 8.03,
+                    "count": 511,
+                    "percent": 8.04,
                     "color": "#bebada"
                 },
                 {
                     "value": "paved",
-                    "count": 87,
-                    "percent": 1.37,
+                    "count": 86,
+                    "percent": 1.35,
                     "color": "#ffffff"
                 },
                 {
@@ -348,15 +348,15 @@
                 "percent": 88.81,
                 "color": "#fb8072"
             },
-            "shannonEntropy": 0.460972,
-            "effectiveDiversity": 1.585614,
+            "shannonEntropy": 0.460692,
+            "effectiveDiversity": 1.585171,
             "lengthFeatureCount": 7077,
             "totalLengthKm": 978.459074,
             "unknownLengthKm": 81.90686,
             "lengthKmByCategory": {
                 "asphalt": 846.753449,
-                "paving_stones": 33.927969,
-                "paved": 9.701174,
+                "paving_stones": 33.979485,
+                "paved": 9.649658,
                 "sett": 3.354068,
                 "concrete": 0.879196,
                 "fine_gravel": 1.25733,
@@ -634,10 +634,10 @@
             "unknown": 23,
             "unknownPercent": 0.03,
             "invalid": 0,
-            "min": 0.019165,
-            "max": 22.321697,
-            "mean": 4.026318,
-            "median": 3.030801,
+            "min": 0.021903,
+            "max": 22.324435,
+            "mean": 4.029056,
+            "median": 3.033539,
             "bins": [
                 {
                     "label": "0–<2",
@@ -650,28 +650,28 @@
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 25570,
+                    "count": 25565,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 17445,
+                    "count": 17395,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 6128,
+                    "count": 6180,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 2141,
+                    "count": 2144,
                     "color": "#443983"
                 },
                 {

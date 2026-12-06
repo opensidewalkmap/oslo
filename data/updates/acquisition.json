@@ -2,8 +2,8 @@
     "provider": "geofabrik_pbf",
     "region": "ostlandet",
     "source_url": "https://download.geofabrik.de/europe/norway/ostlandet/ostlandet-latest.osm.pbf",
-    "snapshot_timestamp": "2026-12-04T21:21:30Z",
-    "acquired_at": "2026-12-05T17:40:28Z",
-    "sha256": "785b283a443564cfe6c48bf703027835b1769f3cdff153bdd790a3f1332e1217",
+    "snapshot_timestamp": "2026-12-05T21:22:02Z",
+    "acquired_at": "2026-12-06T17:37:43Z",
+    "sha256": "1a3b6e78a53df0c82b697ce1127b70fd2cd4cbd5711ac73e0913a1b8fc60e6b8",
     "cache_hit": false
 }

@@ -1,6 +1,6 @@
 {
   "analytical_network": {
-    "byte_size": 9728165,
+    "byte_size": 9728178,
     "feature_count": 60369,
     "filename": "network.parquet",
     "format": "GeoParquet"
@@ -28,7 +28,7 @@
     ],
     "schema_version": 2,
     "segment_count": 432820,
-    "sha256": "508d9d0e15134d18783797efce7a5044d77bfc9599c6e368c50ea479459dbefd",
+    "sha256": "ccec3ec9db0622aaa8a3ed2158b6926da51faee58a2dab6a2254992fe8be2704",
     "spatial_index": "uniform_grid",
     "topology_tolerance": 1e-05
   },
@@ -40,7 +40,7 @@
   },
   "elevation_provider_fingerprint": "a4a4bc7ab35d623e",
   "feature_count": 60369,
-  "generated_at": "2026-12-05T18:18:26.022566+00:00",
+  "generated_at": "2026-12-06T17:59:41.842639+00:00",
   "profile_audit": {
     "blind": {
       "grade_bands": {
@@ -60,10 +60,10 @@
         "incline": 7911,
         "kerb_detectability": 271,
         "lighting": 838,
-        "smoothness": 21366,
-        "surface": 23747,
+        "smoothness": 21367,
+        "surface": 23745,
         "tactile_paving": 4891,
-        "width": 1059
+        "width": 1060
       }
     },
     "elderly": {
@@ -85,9 +85,9 @@
         "incline": 15040,
         "kerb": 1224,
         "lighting": 3,
-        "smoothness": 20543,
-        "surface": 19900,
-        "width": 1260
+        "smoothness": 20544,
+        "surface": 19898,
+        "width": 1261
       }
     },
     "wheelchair": {
@@ -108,9 +108,9 @@
         "crossing": 476,
         "incline": 13193,
         "kerb": 2455,
-        "smoothness": 19997,
-        "surface": 19536,
-        "width": 1338
+        "smoothness": 19998,
+        "surface": 19534,
+        "width": 1339
       }
     }
   },
