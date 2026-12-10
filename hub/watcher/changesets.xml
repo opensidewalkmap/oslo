@@ -4,230 +4,230 @@
     <title>OSWM Watcher Changeset Activity - Oslo, Norway</title>
     <link>https://opensidewalkmap.github.io/oslo/hub/watcher/index.html</link>
     <description>OSM changeset activity monitoring and deletion watch for OpenSidewalkMap interest features in Oslo, Norway.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 23:50:51 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 01:03:25 GMT</lastBuildDate>
     <item>
-        <title>[Activity] OSM Changeset 192924905 by pocketmarten (0 additions, 28 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192924905</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192924905&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify path surfaces&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193079701 by pocketmarten (4 additions, 24 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193079701</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193079701&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; moving some nodes around to make the map more up to date. improving shapes. adding grass, some picnic areas, and a square&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 28&lt;/li&gt;
+    &lt;li&gt;Additions (creations): 4&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 24&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192924905&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192924905&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193079701&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193079701&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 06 Dec 2026 14:53:21 GMT</pubDate>
-        <guid isPermaLink="false">activity_192924905</guid>
+        <pubDate>Wed, 09 Dec 2026 21:18:37 GMT</pubDate>
+        <guid isPermaLink="false">activity_193079701</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192908768 by NKA (17 additions, 8 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192908768</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192908768&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/NKA&quot;&gt;NKA&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Legger til veier fra NVDB november 2026&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193082408 by pocketmarten (20 additions, 7 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193082408</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193082408&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Added parking, playgrounds, picnic areas, sports fields and paths based on Kartverket topo and ortophoto.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-    &lt;li&gt;Additions (creations): 17&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 8&lt;/li&gt;
+    &lt;li&gt;Additions (creations): 20&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 7&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192908768&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192908768&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193082408&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193082408&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 06 Dec 2026 06:22:08 GMT</pubDate>
-        <guid isPermaLink="false">activity_192908768</guid>
+        <pubDate>Wed, 09 Dec 2026 23:25:02 GMT</pubDate>
+        <guid isPermaLink="false">activity_193082408</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192924915 by pocketmarten (0 additions, 6 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192924915</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192924915&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether combined foot- and cycleways are segregated&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193070355 by pocketmarten (2 additions, 13 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193070355</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193070355&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Mostly natural features, added in better forest polygons, scrub and grass. Added traffic chokers on Lindebergveien and added paths.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Additions (creations): 2&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 13&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193070355&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193070355&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Wed, 09 Dec 2026 17:04:08 GMT</pubDate>
+        <guid isPermaLink="false">activity_193070355</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193067524 by pocketmarten (5 additions, 9 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193067524</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193067524&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; More geometry corrections, polygons that follow boundaries and don&amp;#x27;t overlap when they shouldn&amp;#x27;t.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 5&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 9&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193067524&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193067524&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Wed, 09 Dec 2026 16:04:01 GMT</pubDate>
+        <guid isPermaLink="false">activity_193067524</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193071845 by pocketmarten (5 additions, 6 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193071845</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193071845&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; changing some ways from bicycle path to service road, as they are sometimes serviced by motor vehicles. Added some playgrounds, grass, scrub, to better reflect how it appears in ortophoto and kartverket topo.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 5&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 6&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192924915&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192924915&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193071845&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193071845&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 06 Dec 2026 14:53:32 GMT</pubDate>
-        <guid isPermaLink="false">activity_192924915</guid>
+        <pubDate>Wed, 09 Dec 2026 17:39:38 GMT</pubDate>
+        <guid isPermaLink="false">activity_193071845</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192926497 by pocketmarten (0 additions, 3 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192926497</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192926497&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether kerbs have tactile paving&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193063682 by pocketmarten (3 additions, 8 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193063682</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193063682&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Improving geometry precision, adding barriers, changing roads with motor vehicle access and no further pedestrian/cyclist designation away from bicycle paths and foot paths.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 3&lt;/li&gt;
+    &lt;li&gt;Additions (creations): 3&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 8&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192926497&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192926497&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193063682&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193063682&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 06 Dec 2026 15:33:21 GMT</pubDate>
-        <guid isPermaLink="false">activity_192926497</guid>
+        <pubDate>Wed, 09 Dec 2026 14:33:15 GMT</pubDate>
+        <guid isPermaLink="false">activity_193063682</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192926491 by pocketmarten (0 additions, 3 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192926491</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192926491&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Determine the heights of kerbs&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193061392 by pocketmarten (4 additions, 5 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193061392</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193061392&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Various tweaks and corrections. Changed borettslag access roads from cycle path to driveway, as they accept motor vehicle traffic for the residents.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 3&lt;/li&gt;
+    &lt;li&gt;Additions (creations): 4&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 5&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192926491&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192926491&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193061392&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193061392&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 06 Dec 2026 15:33:15 GMT</pubDate>
-        <guid isPermaLink="false">activity_192926491</guid>
+        <pubDate>Wed, 09 Dec 2026 13:47:40 GMT</pubDate>
+        <guid isPermaLink="false">activity_193061392</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192939274 by pocketmarten (0 additions, 2 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192939274</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192939274&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify path surfaces&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192939274&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192939274&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Sun, 06 Dec 2026 21:51:15 GMT</pubDate>
-        <guid isPermaLink="false">activity_192939274</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192925516 by pocketmarten (0 additions, 2 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192925516</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192925516&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Survey tactile paving on steps&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193042468 by nsr2osm (0 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193042468</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193042468&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/nsr2osm&quot;&gt;nsr2osm&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Bus stop import update for Norway&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192925516&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192925516&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193042468&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193042468&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 06 Dec 2026 15:09:12 GMT</pubDate>
-        <guid isPermaLink="false">activity_192925516</guid>
+        <pubDate>Wed, 09 Dec 2026 06:31:15 GMT</pubDate>
+        <guid isPermaLink="false">activity_193042468</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192925504 by pocketmarten (0 additions, 2 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192925504</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192925504&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether steps have a ramp&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193082508 by pocketmarten (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193082508</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193082508&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Adding layer tags to these features in order to declutter the station/kindergarten situation here. Any better way to go about this?&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192925504&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192925504&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193082508&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193082508&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 06 Dec 2026 15:09:01 GMT</pubDate>
-        <guid isPermaLink="false">activity_192925504</guid>
+        <pubDate>Wed, 09 Dec 2026 23:31:47 GMT</pubDate>
+        <guid isPermaLink="false">activity_193082508</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192925491 by pocketmarten (0 additions, 2 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192925491</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192925491&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193079433 by eisa01 (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193079433</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193079433&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/eisa01&quot;&gt;eisa01&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; This is an informal crossing for people walking to the park&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193079433&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193079433&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Wed, 09 Dec 2026 21:08:01 GMT</pubDate>
+        <guid isPermaLink="false">activity_193079433</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193078013 by hkh28 (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193078013</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193078013&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/hkh28&quot;&gt;hkh28&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify which way leads up for steps&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192925491&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192925491&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193078013&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193078013&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 06 Dec 2026 15:08:49 GMT</pubDate>
-        <guid isPermaLink="false">activity_192925491</guid>
+        <pubDate>Wed, 09 Dec 2026 20:23:02 GMT</pubDate>
+        <guid isPermaLink="false">activity_193078013</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192925484 by pocketmarten (0 additions, 2 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192925484</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192925484&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193077981 by hkh28 (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193077981</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193077981&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/hkh28&quot;&gt;hkh28&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether steps have a ramp&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193077981&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193077981&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Wed, 09 Dec 2026 20:22:26 GMT</pubDate>
+        <guid isPermaLink="false">activity_193077981</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193077978 by hkh28 (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193077978</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193077978&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/hkh28&quot;&gt;hkh28&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether steps have handrails&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192925484&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192925484&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193077978&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193077978&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 06 Dec 2026 15:08:37 GMT</pubDate>
-        <guid isPermaLink="false">activity_192925484</guid>
+        <pubDate>Wed, 09 Dec 2026 20:22:14 GMT</pubDate>
+        <guid isPermaLink="false">activity_193077978</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 192921998 by pocketmarten (0 additions, 2 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192921998</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192921998&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify path surfaces&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192921998&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192921998&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Sun, 06 Dec 2026 13:41:06 GMT</pubDate>
-        <guid isPermaLink="false">activity_192921998</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192903578 by pocketmarten (0 additions, 2 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192903578</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192903578&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify path surfaces&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192903578&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192903578&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Sun, 06 Dec 2026 00:06:27 GMT</pubDate>
-        <guid isPermaLink="false">activity_192903578</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192927305 by pocketmarten (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192927305</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192927305&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify step counts&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193050418 by Rundtomkring (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193050418</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193050418&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Rundtomkring&quot;&gt;Rundtomkring&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Justering&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192927305&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192927305&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193050418&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193050418&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 06 Dec 2026 15:53:28 GMT</pubDate>
-        <guid isPermaLink="false">activity_192927305</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 192925315 by pocketmarten (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/192925315</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 192925315&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Determine the heights of kerbs at crossings&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/192925315&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/192925315&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Sun, 06 Dec 2026 15:04:42 GMT</pubDate>
-        <guid isPermaLink="false">activity_192925315</guid>
+        <pubDate>Wed, 09 Dec 2026 09:55:53 GMT</pubDate>
+        <guid isPermaLink="false">activity_193050418</guid>
     </item>
 </channel>
 </rss>
