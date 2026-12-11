@@ -157,6 +157,9 @@
             "3",
             "2"
         ],
+        "network": [
+            "Ruter"
+        ],
         "construction": [
             "footway"
         ],
@@ -255,9 +258,6 @@
         ],
         "area": [
             "yes"
-        ],
-        "network": [
-            "Ruter"
         ],
         "is_sidepath:of:name": [
             "Kongsveien",
@@ -492,6 +492,9 @@
         "flashing_lights": [
             "no"
         ],
+        "network": [
+            "Ruter"
+        ],
         "construction": [
             "footway"
         ],
@@ -578,9 +581,6 @@
         "source:url": [
             "http://www.lahlum.net/nmsv/",
             "http://www.vegvesen.no/_attachment/459784/binary/756667?fast_title=Gjennomf%C3%B8ringsplan.pdf"
-        ],
-        "network": [
-            "Ruter"
         ],
         "check_date:smoothness": [
             "2026-08-07"
@@ -773,14 +773,14 @@
         "ele": [
             "0"
         ],
+        "network": [
+            "Ruter"
+        ],
         "footway": [
             "sidewalk"
         ],
         "area": [
             "yes"
-        ],
-        "network": [
-            "Ruter"
         ],
         "landuse": [
             "traffic_island",
@@ -1440,8 +1440,8 @@
             "Hemingveien",
             "Jensmessveien",
             "Heierstuveien",
-            "Hegdehaugsveien",
             "Myntgata",
+            "Hegdehaugsveien",
             "Rådhusgata",
             "Roald Amundsens gate",
             "Sehesteds gate",
@@ -1742,6 +1742,7 @@
             "Fagerlitrappa",
             "Ospeskogveien",
             "Flesåsveien",
+            "Ole Reistads vei",
             "Bestemors Allé",
             "Røaveien",
             "Ulsholtveien",
@@ -1792,7 +1793,6 @@
             "Opplandgata",
             "Vettaliveien",
             "Dausjøveien",
-            "Ole Reistads vei",
             "Ospestien",
             "Blodbakken",
             "Heikampveien",
@@ -2862,6 +2862,7 @@
             "31",
             "348",
             "230",
+            "63",
             "49",
             "39",
             "44",
@@ -3032,8 +3033,8 @@
             "-2",
             "3",
             "4",
-            "-5",
-            "0"
+            "0",
+            "-5"
         ],
         "level": [
             "1",
@@ -3155,6 +3156,12 @@
         ],
         "ele": [
             "83"
+        ],
+        "network": [
+            "Ruter"
+        ],
+        "network:wikidata": [
+            "Q750292"
         ],
         "construction": [
             "service"
@@ -3705,13 +3712,13 @@
             "Q111057124",
             "Q1098513",
             "Q1367020",
+            "Q936280",
             "Q33208314",
             "Q7848490",
             "Q336668",
             "Q4808432",
             "Q15138612",
             "Q14944091",
-            "Q936280",
             "Q24846874",
             "Q4939389",
             "Q433169",
@@ -4102,6 +4109,7 @@
             "2024-09-24",
             "2026-08-27",
             "2026-03-13",
+            "2026-12-08",
             "2024-06-03",
             "2026-07-04",
             "2026-09-25",
@@ -4768,12 +4776,6 @@
             "19:00",
             "00:06",
             "00:09"
-        ],
-        "network": [
-            "Ruter"
-        ],
-        "network:wikidata": [
-            "Q750292"
         ],
         "piste:priority": [
             "4"

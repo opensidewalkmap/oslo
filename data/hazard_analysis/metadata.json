@@ -1,114 +1,114 @@
 {
   "edge_kind_counts": {
     "crossing": 5968,
-    "footway": 44109,
+    "footway": 44167,
     "sidewalk": 7068,
-    "stairs": 3227
+    "stairs": 3230
   },
-  "feature_count": 60372,
-  "generated_at": "2026-12-10T00:15:27.838199+00:00",
+  "feature_count": 60433,
+  "generated_at": "2026-12-11T02:53:57.082403+00:00",
   "profile_audit": {
     "blind": {
       "most_common_decisive_rules": {
-        "barrier_steps": 2330,
+        "barrier_steps": 2332,
         "crossing_tactile_no": 1314,
-        "downhill_5_to_8_33": 7565,
-        "downhill_8_33_to_12_5": 6212,
-        "downhill_over_12_5": 8316,
+        "downhill_5_to_8_33": 7568,
+        "downhill_8_33_to_12_5": 6223,
+        "downhill_over_12_5": 8325,
         "flush_without_tactile": 278,
         "lowered_without_tactile": 1074,
         "surface_cobble_sett": 485,
-        "surface_gravel": 704,
-        "surface_ground_earth_dirt": 6523
+        "surface_gravel": 703,
+        "surface_ground_earth_dirt": 6529
       },
       "severity_counts": {
-        "0": 27684,
-        "1": 13969,
-        "2": 8880,
-        "3": 9551,
+        "0": 27717,
+        "1": 13976,
+        "2": 8892,
+        "3": 9560,
         "4": 288
       },
       "status_counts": {
-        "hazard_detected": 32688,
-        "insufficient_data": 26045,
-        "no_detected_hazard": 1639
+        "hazard_detected": 32716,
+        "insufficient_data": 26077,
+        "no_detected_hazard": 1640
       }
     },
     "elderly": {
       "most_common_decisive_rules": {
-        "barrier_steps": 2330,
-        "downhill_5_to_8_33": 4354,
-        "downhill_8_33_to_12_5": 3305,
-        "downhill_over_12_5": 4178,
-        "surface_compacted_fine_gravel": 1111,
-        "surface_gravel": 713,
-        "surface_ground_earth_dirt": 6530,
-        "uphill_5_to_8_33": 4326,
-        "uphill_8_33_to_12_5": 3401,
-        "uphill_over_12_5": 4264
+        "barrier_steps": 2332,
+        "downhill_5_to_8_33": 4358,
+        "downhill_8_33_to_12_5": 3308,
+        "downhill_over_12_5": 4180,
+        "surface_compacted_fine_gravel": 1115,
+        "surface_gravel": 712,
+        "surface_ground_earth_dirt": 6536,
+        "uphill_5_to_8_33": 4325,
+        "uphill_8_33_to_12_5": 3409,
+        "uphill_over_12_5": 4271
       },
       "severity_counts": {
-        "0": 27235,
-        "1": 1280,
-        "2": 14599,
-        "3": 8795,
-        "4": 8463
+        "0": 27264,
+        "1": 1284,
+        "2": 14606,
+        "3": 8807,
+        "4": 8472
       },
       "status_counts": {
-        "hazard_detected": 33137,
-        "insufficient_data": 25118,
+        "hazard_detected": 33169,
+        "insufficient_data": 25147,
         "no_detected_hazard": 2117
       }
     },
     "pedestrian": {
       "most_common_decisive_rules": {
-        "barrier_steps": 1869,
-        "downhill_5_to_8_33": 4532,
-        "downhill_8_33_to_12_5": 3305,
-        "downhill_over_12_5": 4175,
+        "barrier_steps": 1870,
+        "downhill_5_to_8_33": 4537,
+        "downhill_8_33_to_12_5": 3308,
+        "downhill_over_12_5": 4177,
         "surface_cobble_sett": 439,
-        "surface_gravel": 714,
-        "surface_ground_earth_dirt": 6543,
-        "uphill_5_to_8_33": 4628,
-        "uphill_8_33_to_12_5": 3401,
-        "uphill_over_12_5": 4263
+        "surface_gravel": 713,
+        "surface_ground_earth_dirt": 6549,
+        "uphill_5_to_8_33": 4627,
+        "uphill_8_33_to_12_5": 3409,
+        "uphill_over_12_5": 4270
       },
       "severity_counts": {
-        "0": 28515,
-        "1": 16655,
-        "2": 6739,
-        "3": 8453,
+        "0": 28548,
+        "1": 16663,
+        "2": 6750,
+        "3": 8462,
         "4": 10
       },
       "status_counts": {
-        "hazard_detected": 31857,
-        "insufficient_data": 26111,
-        "no_detected_hazard": 2404
+        "hazard_detected": 31885,
+        "insufficient_data": 26143,
+        "no_detected_hazard": 2405
       }
     },
     "wheelchair": {
       "most_common_decisive_rules": {
-        "barrier_steps": 3227,
-        "downhill_5_to_8_33": 3285,
-        "downhill_8_33_to_12_5": 3123,
+        "barrier_steps": 3230,
+        "downhill_5_to_8_33": 3288,
+        "downhill_8_33_to_12_5": 3125,
         "surface_cobble_sett": 475,
-        "surface_compacted_fine_gravel": 1387,
-        "surface_gravel": 812,
-        "surface_ground_earth_dirt": 7957,
-        "uphill_5_to_8_33": 3425,
-        "uphill_8_33_to_12_5": 3086,
-        "uphill_over_12_5": 8130
+        "surface_compacted_fine_gravel": 1389,
+        "surface_gravel": 811,
+        "surface_ground_earth_dirt": 7963,
+        "uphill_5_to_8_33": 3424,
+        "uphill_8_33_to_12_5": 3094,
+        "uphill_over_12_5": 8139
       },
       "severity_counts": {
-        "0": 27345,
+        "0": 27374,
         "1": 0,
-        "2": 7837,
-        "3": 14063,
-        "4": 11127
+        "2": 7843,
+        "3": 14078,
+        "4": 11138
       },
       "status_counts": {
-        "hazard_detected": 33027,
-        "insufficient_data": 25109,
+        "hazard_detected": 33059,
+        "insufficient_data": 25138,
         "no_detected_hazard": 2236
       }
     }
@@ -117,7 +117,7 @@
   "ruleset_version": "0.1.0",
   "schema_version": 1,
   "slope_source_counts": {
-    "copernicus_glo30": 60093,
+    "copernicus_glo30": 60154,
     "copernicus_glo90": 202,
     "direct_osm_numeric": 56,
     "missing": 21
