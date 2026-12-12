@@ -4,102 +4,230 @@
     <title>OSWM Watcher Changeset Activity - Oslo, Norway</title>
     <link>https://opensidewalkmap.github.io/oslo/hub/watcher/index.html</link>
     <description>OSM changeset activity monitoring and deletion watch for OpenSidewalkMap interest features in Oslo, Norway.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 04:02:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 03:25:48 GMT</lastBuildDate>
     <item>
-        <title>[Activity] OSM Changeset 193120399 by pocketmarten (10 additions, 4 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/193120399</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193120399&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Added a few new buildings and footpaths, added tags building_passage to conflicting footpaths&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
-&lt;ul&gt;
-    &lt;li&gt;Additions (creations): 10&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 4&lt;/li&gt;
-    &lt;li&gt;Deletions: 0&lt;/li&gt;
-&lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193120399&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193120399&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
-</description>
-        <pubDate>Thu, 10 Dec 2026 18:13:00 GMT</pubDate>
-        <guid isPermaLink="false">activity_193120399</guid>
-    </item>
-    <item>
-        <title>[Activity] OSM Changeset 193129417 by pocketmarten (0 additions, 4 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/193129417</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193129417&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Removed old roads in conflict with the new building at Oen. Made a preliminary building polygon now that the footprint has been added to Kartverket topo.&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193141433 by woodpeck (0 additions, 252 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193141433</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193141433&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/woodpeck&quot;&gt;woodpeck&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; revert undiscussed import&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 4&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 252&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193129417&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193129417&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193141433&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193141433&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Thu, 10 Dec 2026 23:20:10 GMT</pubDate>
-        <guid isPermaLink="false">activity_193129417</guid>
+        <pubDate>Fri, 11 Dec 2026 09:07:03 GMT</pubDate>
+        <guid isPermaLink="false">activity_193141433</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 193103511 by Kartnerd85 (2 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/193103511</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193103511&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Kartnerd85&quot;&gt;Kartnerd85&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Sti&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193141403 by woodpeck (0 additions, 241 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193141403</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193141403&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/woodpeck&quot;&gt;woodpeck&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; revert undiscussed import&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-    &lt;li&gt;Additions (creations): 2&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 241&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193103511&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193103511&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193141403&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193141403&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Thu, 10 Dec 2026 11:53:51 GMT</pubDate>
-        <guid isPermaLink="false">activity_193103511</guid>
+        <pubDate>Fri, 11 Dec 2026 09:06:37 GMT</pubDate>
+        <guid isPermaLink="false">activity_193141403</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 193086005 by pocketmarten (1 additions, 2 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/193086005</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193086005&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; This area is a whole mess of parking areas big and small. I&amp;#x27;ve tried my best to resolve it using street view, kartverket and ortophoto.&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193154660 by uelv (0 additions, 16 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193154660</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193154660&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/uelv&quot;&gt;uelv&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; removed bicycle=yes tags from sidewalks (this is redundant)&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
-    &lt;li&gt;Additions (creations): 1&lt;/li&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 16&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193154660&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193154660&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Fri, 11 Dec 2026 14:01:05 GMT</pubDate>
+        <guid isPermaLink="false">activity_193154660</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193149814 by uelv (0 additions, 13 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193149814</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193149814&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/uelv&quot;&gt;uelv&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; removed bicycle=yes tags from sidewalks&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 13&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193149814&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193149814&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Fri, 11 Dec 2026 12:10:12 GMT</pubDate>
+        <guid isPermaLink="false">activity_193149814</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193153131 by Luc Girod (3 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193153131</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193153131&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Luc Girod&quot;&gt;Luc Girod&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; IMproved geologibygningen&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 3&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193086005&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193086005&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193153131&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193153131&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Thu, 10 Dec 2026 03:18:02 GMT</pubDate>
-        <guid isPermaLink="false">activity_193086005</guid>
+        <pubDate>Fri, 11 Dec 2026 13:26:15 GMT</pubDate>
+        <guid isPermaLink="false">activity_193153131</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 193122404 by pocketmarten (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/193122404</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193122404&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Removed defunct stop Vestbyveien and added new stop Bekkenstenveien (west bound).&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193159313 by pocketmarten (2 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193159313</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193159313&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; gardens and fences&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 2&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193159313&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193159313&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Fri, 11 Dec 2026 15:43:10 GMT</pubDate>
+        <guid isPermaLink="false">activity_193159313</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193142858 by uelv (0 additions, 3 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193142858</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193142858&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/uelv&quot;&gt;uelv&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; added designated to cycleway&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 3&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193142858&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193142858&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Fri, 11 Dec 2026 09:41:55 GMT</pubDate>
+        <guid isPermaLink="false">activity_193142858</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193149602 by uelv (0 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193149602</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193149602&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/uelv&quot;&gt;uelv&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; removed redundant tags&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193149602&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193149602&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Fri, 11 Dec 2026 12:05:47 GMT</pubDate>
+        <guid isPermaLink="false">activity_193149602</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193142372 by uelv (0 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193142372</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193142372&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/uelv&quot;&gt;uelv&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; removed bike=yes from sidewalk (redundant)&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193142372&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193142372&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Fri, 11 Dec 2026 09:30:16 GMT</pubDate>
+        <guid isPermaLink="false">activity_193142372</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193174792 by Morten Lange (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193174792</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193174792&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/Morten Lange&quot;&gt;Morten Lange&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Det er definitivt lagt opp til sykling over &amp;quot;Hansketorvet&amp;quot;&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193122404&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193122404&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193174792&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193174792&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Thu, 10 Dec 2026 19:06:26 GMT</pubDate>
-        <guid isPermaLink="false">activity_193122404</guid>
+        <pubDate>Fri, 11 Dec 2026 23:19:56 GMT</pubDate>
+        <guid isPermaLink="false">activity_193174792</guid>
     </item>
     <item>
-        <title>[Activity] OSM Changeset 193109995 by uelv (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/193109995</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193109995&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/uelv&quot;&gt;uelv&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; serivce road -&amp;gt; footway&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193149625 by uelv (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193149625</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193149625&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/uelv&quot;&gt;uelv&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; removed redundant tag&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
     &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193109995&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193109995&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193149625&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193149625&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Thu, 10 Dec 2026 14:16:40 GMT</pubDate>
-        <guid isPermaLink="false">activity_193109995</guid>
+        <pubDate>Fri, 11 Dec 2026 12:06:30 GMT</pubDate>
+        <guid isPermaLink="false">activity_193149625</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193145840 by GSBattleman (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193145840</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193145840&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/GSBattleman&quot;&gt;GSBattleman&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether ways are lit&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193145840&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193145840&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Fri, 11 Dec 2026 10:42:16 GMT</pubDate>
+        <guid isPermaLink="false">activity_193145840</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193145835 by GSBattleman (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193145835</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193145835&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/GSBattleman&quot;&gt;GSBattleman&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify paths smoothness&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193145835&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193145835&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Fri, 11 Dec 2026 10:42:11 GMT</pubDate>
+        <guid isPermaLink="false">activity_193145835</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193143243 by GSBattleman (0 additions, 1 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193143243</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193143243&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/GSBattleman&quot;&gt;GSBattleman&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify paths smoothness&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193143243&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193143243&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Fri, 11 Dec 2026 09:50:07 GMT</pubDate>
+        <guid isPermaLink="false">activity_193143243</guid>
     </item>
 </channel>
 </rss>
