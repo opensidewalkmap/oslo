@@ -832,10 +832,10 @@
             "block",
             "gate",
             "bollard",
-            "cycle_barrier",
             "swing_gate",
             "lift_gate",
             "bump_gate",
+            "cycle_barrier",
             "kissing_gate",
             "yes",
             "stile",
@@ -1850,7 +1850,6 @@
             "Langteigåsen",
             "Sisikveien",
             "Anne Brannfjelds vei",
-            "Enoks vei",
             "Granbergstubben",
             "Bjørn Magnussons vei",
             "Olasrudveien",
@@ -2387,11 +2386,6 @@
             "2014",
             "2023-02"
         ],
-        "cycle_barrier:installation": [
-            "openable",
-            "fixed",
-            "removable"
-        ],
         "locked": [
             "yes",
             "no"
@@ -2733,6 +2727,11 @@
             "single",
             "double",
             "triple"
+        ],
+        "cycle_barrier:installation": [
+            "fixed",
+            "openable",
+            "removable"
         ],
         "stile": [
             "squeezer"
@@ -4714,6 +4713,7 @@
             "4",
             "3",
             "2.9",
+            "2.3",
             "7.4",
             "2.6",
             "3.8",

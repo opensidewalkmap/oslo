@@ -1,15 +1,41 @@
 [
     {
-        "id": 193239982,
-        "user": "vormsund",
-        "uid": 10593222,
-        "comment": "clean up klemtsrud area, no access areas and none existent roads",
-        "created_at": "2026-12-13T15:41:09Z",
-        "changeset_changes_count": 22,
-        "oswm_changes_count": 1,
-        "changes_count": 22,
+        "id": 193309065,
+        "user": "pocketmarten",
+        "uid": 24124896,
+        "comment": "Specify whether ways are lit",
+        "created_at": "2026-12-15T02:51:08Z",
+        "changeset_changes_count": 11,
+        "oswm_changes_count": 10,
+        "changes_count": 11,
         "additions": 0,
-        "modifications": 1,
+        "modifications": 10,
+        "deletions": 0
+    },
+    {
+        "id": 193309064,
+        "user": "pocketmarten",
+        "uid": 24124896,
+        "comment": "Specify paths smoothness",
+        "created_at": "2026-12-15T02:51:07Z",
+        "changeset_changes_count": 7,
+        "oswm_changes_count": 7,
+        "changes_count": 7,
+        "additions": 0,
+        "modifications": 7,
+        "deletions": 0
+    },
+    {
+        "id": 193309144,
+        "user": "pocketmarten",
+        "uid": 24124896,
+        "comment": "Specify path surfaces",
+        "created_at": "2026-12-15T02:55:44Z",
+        "changeset_changes_count": 2,
+        "oswm_changes_count": 2,
+        "changes_count": 2,
+        "additions": 0,
+        "modifications": 2,
         "deletions": 0
     }
 ]

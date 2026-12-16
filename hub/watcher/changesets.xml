@@ -4,22 +4,54 @@
     <title>OSWM Watcher Changeset Activity - Oslo, Norway</title>
     <link>https://opensidewalkmap.github.io/oslo/hub/watcher/index.html</link>
     <description>OSM changeset activity monitoring and deletion watch for OpenSidewalkMap interest features in Oslo, Norway.</description>
-    <lastBuildDate>Mon, 14 Dec 2026 01:29:38 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 05:39:39 GMT</lastBuildDate>
     <item>
-        <title>[Activity] OSM Changeset 193239982 by vormsund (0 additions, 1 modifications, 0 deletions)</title>
-        <link>https://www.openstreetmap.org/changeset/193239982</link>
-        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193239982&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/vormsund&quot;&gt;vormsund&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; clean up klemtsrud area, no access areas and none existent roads&lt;/p&gt;
+        <title>[Activity] OSM Changeset 193309065 by pocketmarten (0 additions, 10 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193309065</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193309065&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify whether ways are lit&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
 &lt;ul&gt;
     &lt;li&gt;Additions (creations): 0&lt;/li&gt;
-    &lt;li&gt;Modifications (tags/geom): 1&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 10&lt;/li&gt;
     &lt;li&gt;Deletions: 0&lt;/li&gt;
 &lt;/ul&gt;
-&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193239982&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193239982&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193309065&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193309065&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
 </description>
-        <pubDate>Sun, 13 Dec 2026 15:41:09 GMT</pubDate>
-        <guid isPermaLink="false">activity_193239982</guid>
+        <pubDate>Tue, 15 Dec 2026 02:51:08 GMT</pubDate>
+        <guid isPermaLink="false">activity_193309065</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193309064 by pocketmarten (0 additions, 7 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193309064</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193309064&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify paths smoothness&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 7&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193309064&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193309064&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 15 Dec 2026 02:51:07 GMT</pubDate>
+        <guid isPermaLink="false">activity_193309064</guid>
+    </item>
+    <item>
+        <title>[Activity] OSM Changeset 193309144 by pocketmarten (0 additions, 2 modifications, 0 deletions)</title>
+        <link>https://www.openstreetmap.org/changeset/193309144</link>
+        <description>&lt;p&gt;&lt;strong&gt;OSM Changeset 193309144&lt;/strong&gt; by &lt;a href=&quot;https://www.openstreetmap.org/user/pocketmarten&quot;&gt;pocketmarten&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Comment:&lt;/strong&gt; Specify path surfaces&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Edits to OSWM features:&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+    &lt;li&gt;Additions (creations): 0&lt;/li&gt;
+    &lt;li&gt;Modifications (tags/geom): 2&lt;/li&gt;
+    &lt;li&gt;Deletions: 0&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;&lt;strong&gt;Links:&lt;/strong&gt; &lt;a href=&quot;https://www.openstreetmap.org/changeset/193309144&quot;&gt;OSM&lt;/a&gt; | &lt;a href=&quot;https://osmcha.org/changesets/193309144&quot;&gt;OSMCha&lt;/a&gt;&lt;/p&gt;
+</description>
+        <pubDate>Tue, 15 Dec 2026 02:55:44 GMT</pubDate>
+        <guid isPermaLink="false">activity_193309144</guid>
     </item>
 </channel>
 </rss>
