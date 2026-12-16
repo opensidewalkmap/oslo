@@ -1,3 +1,8 @@
 {
-    "provider": "overpass"
+    "provider": "geofabrik_city_replication",
+    "source_url": "https://download.geofabrik.de/europe/norway/ostlandet/updates",
+    "sequence": 251,
+    "sha256": "1532e728f118035e9e5b26cb0394fed7448fa05cbaa88690a4dfa87776b378fa",
+    "snapshot_timestamp": "2026-12-15T21:21:14Z",
+    "acquired_at": "2026-12-16T16:08:59Z"
 }

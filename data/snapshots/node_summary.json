@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Oslo, Norway",
-    "generated_at": "2026-12-16T04:38:37.514122+00:00",
+    "generated_at": "2026-12-16T16:08:11.648291+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",

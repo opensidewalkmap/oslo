@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/oslo/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-16T04:46:06+00:00",
+    "updated": "2026-12-16T16:10:14+00:00",
     "node_registry": {
       "Data Fetching": "2026-12-15T21:21:14Z",
       "Versioning Data": "2026-12-14T01:56:42Z",
-      "Data Pre-Processing": "2026-12-16T04:21:08Z",
-      "Data Quality Tool": "2026-12-16T04:39:00Z",
-      "Completeness Analysis": "2026-12-16T04:45:50Z",
-      "Statistical Charts": "2026-12-16T04:46:06Z",
+      "Data Pre-Processing": "2026-12-16T16:02:26Z",
+      "Data Quality Tool": "2026-12-16T16:08:33Z",
+      "Completeness Analysis": "2026-12-16T16:09:47Z",
+      "Statistical Charts": "2026-12-16T16:10:14Z",
       "OSWM Codebase Revision": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
-      "Pipeline Success": "2026-12-14T01:29:38Z",
+      "Pipeline Success": "2026-12-16T05:39:39Z",
       "Wiki check for keys": "2026-12-14T02:03:18Z"
     }
   },
@@ -103,11 +103,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-16T04:46:06+00:00",
+    "generated_at": "2026-12-16T16:10:14+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "c0b0fbeb6ad6478bd73335cfd82d0297346d169b",
-      "commit_date": "2026-12-13T12:31:45-03:00"
+      "commit": "07efd47c418dbe92902348fe7d9a683549ca9dd0",
+      "commit_date": "2026-12-16T10:06:26-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -122,7 +122,7 @@
       "byte_size": 3100,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "1625ccd6cc49617c0a007a660513c72b5d62c06659e24f9298e82ed96ca2cf81"
+        "value": "bd518ff0f77da8fa34d4c767ed7bdc36dfe8e48fb42b767e521982fb69f706c3"
       }
     },
     {
@@ -155,10 +155,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/routing/network.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 36040841,
+      "byte_size": 36040840,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "75643ae87fb5ceca596491527778701512e2e59a87d4dab7b5789b3381e9e65f"
+        "value": "2d69ddb2d4ee8fc64080a8f9123d21a2a2257e371b3bbe738b01de2d7d2944bb"
       }
     },
     {
@@ -194,7 +194,7 @@
       "byte_size": 219,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "131cbe4c5a243bd5409ca51b7e596db0263146ccf4c52325eefb6827925174d3"
+        "value": "f666297f69153cb39b16b66cac3da7ee11dd95dc5b1ad0f3cd30f3bcf3ce320b"
       }
     }
   ],
