@@ -6,7 +6,7 @@
     "stairs": 3231
   },
   "feature_count": 60438,
-  "generated_at": "2026-12-16T16:14:12.967594+00:00",
+  "generated_at": "2026-12-17T15:44:50.867327+00:00",
   "profile_audit": {
     "blind": {
       "most_common_decisive_rules": {
@@ -48,16 +48,16 @@
         "uphill_over_12_5": 4272
       },
       "severity_counts": {
-        "0": 27266,
+        "0": 27268,
         "1": 1285,
         "2": 14605,
-        "3": 8809,
+        "3": 8807,
         "4": 8473
       },
       "status_counts": {
-        "hazard_detected": 33172,
+        "hazard_detected": 33170,
         "insufficient_data": 25145,
-        "no_detected_hazard": 2121
+        "no_detected_hazard": 2123
       }
     },
     "pedestrian": {
@@ -74,42 +74,42 @@
         "uphill_over_12_5": 4271
       },
       "severity_counts": {
-        "0": 28551,
-        "1": 16663,
+        "0": 28553,
+        "1": 16661,
         "2": 6751,
         "3": 8463,
         "4": 10
       },
       "status_counts": {
-        "hazard_detected": 31887,
+        "hazard_detected": 31885,
         "insufficient_data": 26139,
-        "no_detected_hazard": 2412
+        "no_detected_hazard": 2414
       }
     },
     "wheelchair": {
       "most_common_decisive_rules": {
         "barrier_steps": 3231,
         "downhill_5_to_8_33": 3288,
-        "downhill_8_33_to_12_5": 3124,
+        "downhill_8_33_to_12_5": 3125,
         "surface_cobble_sett": 475,
         "surface_compacted_fine_gravel": 1391,
         "surface_gravel": 811,
         "surface_ground_earth_dirt": 7962,
         "uphill_5_to_8_33": 3422,
-        "uphill_8_33_to_12_5": 3096,
+        "uphill_8_33_to_12_5": 3097,
         "uphill_over_12_5": 8140
       },
       "severity_counts": {
-        "0": 27376,
+        "0": 27378,
         "1": 0,
         "2": 7843,
-        "3": 14079,
-        "4": 11140
+        "3": 14081,
+        "4": 11136
       },
       "status_counts": {
-        "hazard_detected": 33062,
+        "hazard_detected": 33060,
         "insufficient_data": 25136,
-        "no_detected_hazard": 2240
+        "no_detected_hazard": 2242
       }
     }
   },
