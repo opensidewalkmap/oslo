@@ -5037,9 +5037,6 @@
         "source:access": [
             "https://seeiendom.kartverket.no/eiendom/0301/48/379/0/0"
         ],
-        "disused:highway": [
-            "track"
-        ],
         "class:no": [
             "trillesti"
         ],
@@ -5085,9 +5082,6 @@
         ],
         "image:0": [
             "https://images.mapillary.com/xYbp4R5RQBTuUwF6XonkSt/thumb-2048.jpg"
-        ],
-        "disused:piste:type": [
-            "nordic"
         ],
         "horse_scale": [
             "impossible",
