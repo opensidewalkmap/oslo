@@ -54,7 +54,6 @@
         "abandoned:trailblazed",
         "marked_trail",
         "was:trailblazed",
-        "separated",
         "horse:name",
         "dismount",
         "foot:lanes",
@@ -77,7 +76,6 @@
         "check_date:bicycle",
         "access:temporary",
         "was:piste:grooming",
-        "image:0",
-        "disused:piste:type"
+        "image:0"
     ]
 }
