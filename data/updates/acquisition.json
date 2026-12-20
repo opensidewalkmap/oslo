@@ -1,8 +1,8 @@
 {
     "provider": "geofabrik_city_replication",
     "source_url": "https://download.geofabrik.de/europe/norway/ostlandet/updates",
-    "sequence": 254,
-    "sha256": "d2405a04161fd2872e6056d2e6747fd25b12567d80ea16de5f2b25c27c2e62ea",
-    "snapshot_timestamp": "2026-12-18T21:21:19Z",
-    "acquired_at": "2026-12-19T14:44:00Z"
+    "sequence": 255,
+    "sha256": "ae675b1ce7a16d31f5a915ce1fd7df54858c4b0be5eed8eb8982ab3b7320486d",
+    "snapshot_timestamp": "2026-12-19T21:20:56Z",
+    "acquired_at": "2026-12-20T14:55:23Z"
 }

@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/oslo/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-19T14:51:52+00:00",
+    "updated": "2026-12-20T15:02:15+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-18T21:21:19Z",
+      "Data Fetching": "2026-12-19T21:20:56Z",
       "Versioning Data": "2026-12-14T01:56:42Z",
-      "Data Pre-Processing": "2026-12-19T14:44:13Z",
-      "Data Quality Tool": "2026-12-19T14:50:20Z",
-      "Completeness Analysis": "2026-12-19T14:51:36Z",
-      "Statistical Charts": "2026-12-19T14:51:52Z",
+      "Data Pre-Processing": "2026-12-20T14:55:35Z",
+      "Data Quality Tool": "2026-12-20T15:00:52Z",
+      "Completeness Analysis": "2026-12-20T15:02:00Z",
+      "Statistical Charts": "2026-12-20T15:02:15Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-18T19:38:21Z",
+      "Pipeline Success": "2026-12-19T15:09:28Z",
       "Wiki check for keys": "2026-12-14T02:03:18Z"
     }
   },
@@ -102,7 +102,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-19T14:51:52+00:00",
+    "generated_at": "2026-12-20T15:02:15+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -117,10 +117,10 @@
     "download_url": "https://opensidewalkmap.github.io/oslo/data/processed/kerbs.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 358661,
+    "byte_size": 358697,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "9e0683f6a3bdc1f980d0969cedd3580d7cb46e8da79e14f6cf8a378a69a18052"
+      "value": "5f5f0969969b3433efed8ac3708cc25b50c9373bb4998e45c5b0fc72a089acd6"
     }
   },
   "links": [
