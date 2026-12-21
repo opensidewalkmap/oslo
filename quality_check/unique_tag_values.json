@@ -266,6 +266,9 @@
         "area:highway": [
             "footway"
         ],
+        "check_date:lit": [
+            "2026-12-20"
+        ],
         "FIXME": [
             "continue"
         ],
@@ -902,7 +905,8 @@
             "zebra"
         ],
         "check_date:tactile_paving": [
-            "2026-09-06"
+            "2026-09-06",
+            "2026-12-20"
         ],
         "source": [
             "survey",
@@ -4158,7 +4162,8 @@
             "2025-12-13",
             "2025-10-31",
             "2025-11-13",
-            "2026-10-05"
+            "2026-10-05",
+            "2026-12-20"
         ],
         "piste:difficulty": [
             "novice",
@@ -4586,7 +4591,8 @@
             "2026-09-02",
             "2026-07-13",
             "2025-11-12",
-            "2026-02-26"
+            "2026-02-26",
+            "2026-12-20"
         ],
         "disused:railway": [
             "yes"
@@ -4630,7 +4636,13 @@
             "yes",
             "no"
         ],
-        "parking:lane:right": [
+        "parking:left": [
+            "no"
+        ],
+        "parking:right": [
+            "yes"
+        ],
+        "parking:right:orientation": [
             "diagonal"
         ],
         "access:conditional": [
@@ -4914,12 +4926,6 @@
             "residential",
             "footway"
         ],
-        "parking:left": [
-            "no"
-        ],
-        "parking:right": [
-            "yes"
-        ],
         "subway": [
             "yes",
             "gravel"
@@ -4940,7 +4946,8 @@
             "no"
         ],
         "check_date:lit": [
-            "2023-06-29"
+            "2023-06-29",
+            "2026-12-20"
         ],
         "not:name": [
             "Kalbakkveien"
@@ -5033,7 +5040,8 @@
             "2026-09-13",
             "2026-10-02",
             "2026-07-14",
-            "2023-01-09"
+            "2023-01-09",
+            "2026-12-20"
         ],
         "source:access": [
             "https://seeiendom.kartverket.no/eiendom/0301/48/379/0/0"

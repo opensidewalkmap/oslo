@@ -6,7 +6,7 @@
     "stairs": 3231
   },
   "feature_count": 60451,
-  "generated_at": "2026-12-20T15:05:58.941822+00:00",
+  "generated_at": "2026-12-21T18:39:46.188446+00:00",
   "profile_audit": {
     "blind": {
       "most_common_decisive_rules": {
@@ -39,13 +39,13 @@
         "barrier_steps": 2333,
         "downhill_5_to_8_33": 4361,
         "downhill_8_33_to_12_5": 3307,
-        "downhill_over_12_5": 4180,
+        "downhill_over_12_5": 4178,
         "surface_compacted_fine_gravel": 1117,
         "surface_gravel": 712,
         "surface_ground_earth_dirt": 6537,
         "uphill_5_to_8_33": 4324,
         "uphill_8_33_to_12_5": 3412,
-        "uphill_over_12_5": 4273
+        "uphill_over_12_5": 4275
       },
       "severity_counts": {
         "0": 27274,
@@ -65,13 +65,13 @@
         "barrier_steps": 1871,
         "downhill_5_to_8_33": 4540,
         "downhill_8_33_to_12_5": 3307,
-        "downhill_over_12_5": 4177,
+        "downhill_over_12_5": 4175,
         "surface_cobble_sett": 439,
         "surface_gravel": 713,
         "surface_ground_earth_dirt": 6550,
         "uphill_5_to_8_33": 4626,
         "uphill_8_33_to_12_5": 3412,
-        "uphill_over_12_5": 4272
+        "uphill_over_12_5": 4274
       },
       "severity_counts": {
         "0": 28560,
@@ -97,7 +97,7 @@
         "surface_ground_earth_dirt": 7963,
         "uphill_5_to_8_33": 3422,
         "uphill_8_33_to_12_5": 3098,
-        "uphill_over_12_5": 8141
+        "uphill_over_12_5": 8143
       },
       "severity_counts": {
         "0": 27384,

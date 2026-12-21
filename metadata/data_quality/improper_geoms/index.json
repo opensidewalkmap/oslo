@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/oslo/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-20T15:51:56+00:00",
+    "updated": "2026-12-21T18:34:39+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-19T21:20:56Z",
+      "Data Fetching": "2026-12-20T21:21:20Z",
       "Versioning Data": "2026-12-20T15:46:07Z",
-      "Data Pre-Processing": "2026-12-20T15:46:20Z",
-      "Data Quality Tool": "2026-12-20T15:46:44Z",
-      "Completeness Analysis": "2026-12-20T15:02:00Z",
-      "Statistical Charts": "2026-12-20T15:46:54Z",
+      "Data Pre-Processing": "2026-12-21T18:24:40Z",
+      "Data Quality Tool": "2026-12-21T18:32:48Z",
+      "Completeness Analysis": "2026-12-21T18:34:21Z",
+      "Statistical Charts": "2026-12-21T18:34:39Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
       "Pipeline Success": "2026-12-20T15:16:15Z",
       "Wiki check for keys": "2026-12-20T15:51:56Z"
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-20T15:51:56+00:00",
+    "generated_at": "2026-12-21T18:34:39+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -122,7 +122,7 @@
       "byte_size": 16834,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "d1af0b160ae8e82843cc631e89ab4aff82f28519fb08300713e18c128ad66951"
+        "value": "99298c593ad5518d92c078ab8ec6931a4d7dfc7eaec2cb23f0e5669ee6e7b35c"
       }
     },
     {
@@ -134,7 +134,7 @@
       "byte_size": 400834,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "07f979a0b1059d8f4bfdc819a2bab8cd5c33c7f8f2e8817542fec521899c34b4"
+        "value": "3e8bfeef5a2a5d9ca8e8884d3586571703b172fc7d48f85be02b98994e2e5f1d"
       }
     },
     {
@@ -146,7 +146,7 @@
       "byte_size": 43790,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "3630a35b035b4a6f531e1c40c0a1fe5322eb1b46eacf89763c58d0e4fe534671"
+        "value": "eca9f8baf2402c1e2382a742e4583d266f09ecf3c687e31ade59c3df72314b95"
       }
     }
   ],

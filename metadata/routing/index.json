@@ -70,14 +70,14 @@
     "geometry": "https://opensidewalkmap.github.io/oslo/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-20T15:51:56+00:00",
+    "updated": "2026-12-21T18:34:39+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-19T21:20:56Z",
+      "Data Fetching": "2026-12-20T21:21:20Z",
       "Versioning Data": "2026-12-20T15:46:07Z",
-      "Data Pre-Processing": "2026-12-20T15:46:20Z",
-      "Data Quality Tool": "2026-12-20T15:46:44Z",
-      "Completeness Analysis": "2026-12-20T15:02:00Z",
-      "Statistical Charts": "2026-12-20T15:46:54Z",
+      "Data Pre-Processing": "2026-12-21T18:24:40Z",
+      "Data Quality Tool": "2026-12-21T18:32:48Z",
+      "Completeness Analysis": "2026-12-21T18:34:21Z",
+      "Statistical Charts": "2026-12-21T18:34:39Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
       "Pipeline Success": "2026-12-20T15:16:15Z",
       "Wiki check for keys": "2026-12-20T15:51:56Z"
@@ -103,7 +103,7 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-20T15:51:56+00:00",
+    "generated_at": "2026-12-21T18:34:39+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
       "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
@@ -122,7 +122,7 @@
       "byte_size": 3100,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "b82cd64d1e40bb7f9a94bcf8411c4e5752073d45a17fcb8d080df61f4f7e5c38"
+        "value": "1295745f83506f7e59be3ac60a81387e785e3eee10bdc5362b7992f0d74a7f97"
       }
     },
     {
@@ -134,7 +134,7 @@
       "byte_size": 30972044,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a5d951db9575a4e1e3db80abc54dd092b05a8a8db67d3655dc78766ba395ddbb"
+        "value": "ff1b1f275211cef77c0e22cb38201da6351bbec1781df4d97bfb1e957bd7108a"
       }
     },
     {
@@ -143,10 +143,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/routing/network.parquet.metadata.json",
       "media_type": "application/vnd.apache.parquet",
       "format": "GeoParquet",
-      "byte_size": 9688402,
+      "byte_size": 9687822,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "54cdcbfeb6a3d7d2ed0e48a465ff89a020069bc8ab6e1083533d181c64869f20"
+        "value": "024b37f99017bbf7231cf45659a18cd245299a2668114aeb0e54c00374cc524f"
       }
     },
     {
@@ -155,10 +155,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/routing/network.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 36042265,
+      "byte_size": 36042264,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "7f1d1f5e6d09dafc9c91ea31abc276941ada7ad4c094a154198fc90044af63e0"
+        "value": "f78dfa04ca2cad26500e56f68ba7e2a0a325d67e7ea3eba43a3c7429910dd20c"
       }
     },
     {
@@ -170,7 +170,7 @@
       "byte_size": 3923,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "a501a4b16c27cf42631c4ed0c957a80fb36c03a03f7385aaa806ed3deadb9095"
+        "value": "815066ecc25612769821c6fcdcc126b0bdda2ca1e34e13d66e60efd4ac0fd978"
       }
     },
     {
@@ -179,10 +179,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/routing/slope_cache.json.metadata.json",
       "media_type": "application/json",
       "format": "JSON",
-      "byte_size": 10731905,
+      "byte_size": 10732087,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "ba67050c30c0f63f24972be3a62bb44ba951ca3d31d3fbb9927e2c91ceed98e6"
+        "value": "fa0c08fcf742b3e8d33cc87a6493073dd1fd3f93b7b72ecdcc8177b0b68387e4"
       }
     },
     {
@@ -194,7 +194,7 @@
       "byte_size": 219,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "8125dfc75b3b1832756b508cda367c4e48a7e7cee7a428f2a1dfdd74bdef4708"
+        "value": "4ffb359c39a8235e4a1c8ce3d795a05d89346a780f56bf687bcbe7fa06894c67"
       }
     }
   ],
