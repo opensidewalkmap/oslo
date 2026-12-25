@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/oslo/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-24T16:11:43+00:00",
+    "updated": "2026-12-25T16:14:35+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-23T21:21:27Z",
+      "Data Fetching": "2026-12-24T21:21:14Z",
       "Versioning Data": "2026-12-20T15:46:07Z",
-      "Data Pre-Processing": "2026-12-24T16:01:53Z",
-      "Data Quality Tool": "2026-12-24T16:09:57Z",
-      "Completeness Analysis": "2026-12-24T16:11:27Z",
-      "Statistical Charts": "2026-12-24T16:11:43Z",
+      "Data Pre-Processing": "2026-12-25T16:04:32Z",
+      "Data Quality Tool": "2026-12-25T16:12:42Z",
+      "Completeness Analysis": "2026-12-25T16:14:18Z",
+      "Statistical Charts": "2026-12-25T16:14:35Z",
       "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-23T16:37:15Z",
+      "Pipeline Success": "2026-12-24T16:28:30Z",
       "Wiki check for keys": "2026-12-20T15:51:56Z"
     }
   },
@@ -103,11 +103,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-24T16:11:43+00:00",
+    "generated_at": "2026-12-25T16:14:35+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "commit_date": "2026-12-18T16:16:26-03:00"
+      "commit": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
+      "commit_date": "2026-12-24T19:54:02-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -122,7 +122,7 @@
       "byte_size": 3100,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "ca395bcd5e893ea54e12f06165a9d6342407cb68d46e556326cc99765396a6a0"
+        "value": "628d86256d448d12999772d882da8f98184fae3560f0bf11fcc32ae64db2b89d"
       }
     },
     {
@@ -155,10 +155,10 @@
       "metadata": "https://opensidewalkmap.github.io/oslo/metadata/routing/network.pmtiles.metadata.json",
       "media_type": "application/vnd.pmtiles",
       "format": "PMTiles",
-      "byte_size": 36044037,
+      "byte_size": 36044036,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "50373342e29cc670896306769b8e6c7474f7b572308432d403bc5d1a50e37818"
+        "value": "f5f7e760f3d19b787db0badbd5efc4da9bacc646c5a9ee89e5cb5de2e2d0451c"
       }
     },
     {
@@ -194,7 +194,7 @@
       "byte_size": 219,
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "2c6fecd6e31ad2dc5a51281a413c63bf43c2beafb87b23b92f9d5eff29d3e5d8"
+        "value": "c1fcafa4b20ae3fe2adcbbc8fdcbc957ad6db6c2ac871040a347a3f40b0b8686"
       }
     }
   ],
