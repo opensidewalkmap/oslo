@@ -70,16 +70,16 @@
     "geometry": "https://opensidewalkmap.github.io/oslo/data/boundaries/polygon.geojson"
   },
   "temporal": {
-    "updated": "2026-12-25T16:14:35+00:00",
+    "updated": "2026-12-26T15:28:19+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-24T21:21:14Z",
+      "Data Fetching": "2026-12-25T21:21:35Z",
       "Versioning Data": "2026-12-20T15:46:07Z",
-      "Data Pre-Processing": "2026-12-25T16:04:32Z",
-      "Data Quality Tool": "2026-12-25T16:12:42Z",
-      "Completeness Analysis": "2026-12-25T16:14:18Z",
-      "Statistical Charts": "2026-12-25T16:14:35Z",
-      "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-24T16:28:30Z",
+      "Data Pre-Processing": "2026-12-26T15:21:03Z",
+      "Data Quality Tool": "2026-12-26T15:27:01Z",
+      "Completeness Analysis": "2026-12-26T15:28:06Z",
+      "Statistical Charts": "2026-12-26T15:28:19Z",
+      "OSWM Codebase Revision": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
+      "Pipeline Success": "2026-12-25T16:32:48Z",
       "Wiki check for keys": "2026-12-20T15:51:56Z"
     }
   },
@@ -87,7 +87,7 @@
     "process_description": "Acquired from OpenStreetMap-compatible services for the configured node coverage.",
     "sources": [
       "OpenStreetMap",
-      "ohsome API"
+      "Geofabrik"
     ]
   },
   "quality": {
@@ -102,11 +102,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-25T16:14:35+00:00",
+    "generated_at": "2026-12-26T15:28:19+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
-      "commit_date": "2026-12-24T19:54:02-03:00"
+      "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
+      "commit_date": "2026-12-25T20:54:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -117,10 +117,10 @@
     "download_url": "https://opensidewalkmap.github.io/oslo/data/raw/crossings.parquet",
     "media_type": "application/vnd.apache.parquet",
     "format": "GeoParquet",
-    "byte_size": 591593,
+    "byte_size": 591589,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "5c41df8671a11b42d11050f9c6f151dc754095cf5d29aecb045f16ffd2ce25ea"
+      "value": "770cfd86c722f1295031f6a5acbaf9b001999f1fa2a3e22e303f83503d8b9a9a"
     }
   },
   "links": [

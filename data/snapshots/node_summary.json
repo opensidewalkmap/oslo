@@ -1,25 +1,25 @@
 {
     "schema_version": 1,
     "node_name": "Oslo, Norway",
-    "generated_at": "2026-12-25T16:12:15.286242+00:00",
+    "generated_at": "2026-12-26T15:26:44.238107+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
-            "total": 72021,
-            "known": 72021,
+            "total": 72023,
+            "known": 72023,
             "unknown": 0,
             "unknownPercent": 0.0,
             "knownCategoryCount": 8,
             "categories": [
                 {
                     "value": "main_footways",
-                    "count": 23592,
-                    "percent": 32.76,
+                    "count": 23591,
+                    "percent": 32.75,
                     "color": "#299077"
                 },
                 {
                     "value": "potential_footways",
-                    "count": 19604,
+                    "count": 19607,
                     "percent": 27.22,
                     "color": "#9569a4"
                 },
@@ -62,18 +62,18 @@
             ],
             "dominant": {
                 "value": "main_footways",
-                "count": 23592,
-                "percent": 32.76,
+                "count": 23591,
+                "percent": 32.75,
                 "color": "#299077"
             },
-            "shannonEntropy": 1.653447,
-            "effectiveDiversity": 5.224958,
-            "lengthFeatureCount": 60000,
-            "totalLengthKm": 5552.360099,
+            "shannonEntropy": 1.65344,
+            "effectiveDiversity": 5.224921,
+            "lengthFeatureCount": 60002,
+            "totalLengthKm": 5552.62101,
             "unknownLengthKm": 0.0,
             "lengthKmByCategory": {
-                "main_footways": 1200.317621,
-                "potential_footways": 2491.062202,
+                "main_footways": 1200.317618,
+                "potential_footways": 2491.323117,
                 "kerbs": 0.0,
                 "sidewalks": 978.510307,
                 "crossings": 69.779392,
@@ -629,42 +629,42 @@
         },
         "age": {
             "kind": "numeric",
-            "total": 72021,
-            "known": 72012,
-            "unknown": 9,
-            "unknownPercent": 0.01,
+            "total": 72023,
+            "known": 72011,
+            "unknown": 12,
+            "unknownPercent": 0.02,
             "invalid": 0,
-            "min": 0.013689,
-            "max": 22.376454,
-            "mean": 4.059021,
-            "median": 3.085558,
+            "min": 0.016427,
+            "max": 22.379192,
+            "mean": 4.061769,
+            "median": 3.088296,
             "bins": [
                 {
                     "label": "0–<2",
                     "lower": 0.0,
                     "upper": 2.0,
-                    "count": 16640,
+                    "count": 16636,
                     "color": "#90d743"
                 },
                 {
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 25460,
+                    "count": 25463,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 17372,
+                    "count": 17365,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 6121,
+                    "count": 6128,
                     "color": "#31688e"
                 },
                 {
@@ -709,14 +709,14 @@
         },
         "n_revs": {
             "kind": "numeric",
-            "total": 72021,
-            "known": 71992,
-            "unknown": 9,
-            "unknownPercent": 0.01,
+            "total": 72023,
+            "known": 71991,
+            "unknown": 12,
+            "unknownPercent": 0.02,
             "invalid": 20,
             "min": 1.0,
             "max": 47.0,
-            "mean": 3.180076,
+            "mean": 3.180009,
             "median": 2.0,
             "bins": [
                 {
@@ -730,7 +730,7 @@
                     "label": "5–<10",
                     "lower": 5.0,
                     "upper": 10.0,
-                    "count": 11878,
+                    "count": 11877,
                     "color": "#51127c"
                 },
                 {

@@ -34,16 +34,16 @@
   ],
   "spatial": null,
   "temporal": {
-    "updated": "2026-12-25T16:14:35+00:00",
+    "updated": "2026-12-26T15:28:19+00:00",
     "node_registry": {
-      "Data Fetching": "2026-12-24T21:21:14Z",
+      "Data Fetching": "2026-12-25T21:21:35Z",
       "Versioning Data": "2026-12-20T15:46:07Z",
-      "Data Pre-Processing": "2026-12-25T16:04:32Z",
-      "Data Quality Tool": "2026-12-25T16:12:42Z",
-      "Completeness Analysis": "2026-12-25T16:14:18Z",
-      "Statistical Charts": "2026-12-25T16:14:35Z",
-      "OSWM Codebase Revision": "4da1c91791749a8bb4c5ce9c7de0ce6879a176fc",
-      "Pipeline Success": "2026-12-24T16:28:30Z",
+      "Data Pre-Processing": "2026-12-26T15:21:03Z",
+      "Data Quality Tool": "2026-12-26T15:27:01Z",
+      "Completeness Analysis": "2026-12-26T15:28:06Z",
+      "Statistical Charts": "2026-12-26T15:28:19Z",
+      "OSWM Codebase Revision": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
+      "Pipeline Success": "2026-12-25T16:32:48Z",
       "Wiki check for keys": "2026-12-20T15:51:56Z"
     }
   },
@@ -67,11 +67,11 @@
   "metadata_generation": {
     "generator": "oswm_codebase.metadata.metadata_generation",
     "profile_version": "1.0.0",
-    "generated_at": "2026-12-25T16:14:35+00:00",
+    "generated_at": "2026-12-26T15:28:19+00:00",
     "code": {
       "repository": "https://github.com/kauevestena/oswm_codebase",
-      "commit": "4bbbb0a8a48c63c0c0f102fef0f49eb2dc6d1769",
-      "commit_date": "2026-12-24T19:54:02-03:00"
+      "commit": "4d7e75d70e7b82c27fb8e0f53ad991e2dc505aa7",
+      "commit_date": "2026-12-25T20:54:58-03:00"
     },
     "source_root": "data",
     "deterministic": true
@@ -85,7 +85,7 @@
     "byte_size": 3100,
     "checksum": {
       "algorithm": "SHA-256",
-      "value": "628d86256d448d12999772d882da8f98184fae3560f0bf11fcc32ae64db2b89d"
+      "value": "241adf9fd635fb3c1b93ad647057e1129b4c1afe70f0d67773a719f79bb26886"
     }
   },
   "links": [

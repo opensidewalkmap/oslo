@@ -10,9 +10,11 @@ osm_id,feat_type,key,value,commentary
 1484754015,node,last_update,10-11-2021,Feature has not been updated in 5 years or more
 1485390496,node,last_update,1-9-2021,Feature has not been updated in 5 years or more
 2305536268,node,last_update,5-11-2020,Feature has not been updated in 5 years or more
+2340971063,node,last_update,25-12-2021,Feature has not been updated in 5 years or more
 2503187204,node,last_update,8-8-2019,Feature has not been updated in 5 years or more
 2503187239,node,last_update,9-8-2019,Feature has not been updated in 5 years or more
 2503187265,node,last_update,9-8-2019,Feature has not been updated in 5 years or more
+2503187296,node,last_update,25-12-2021,Feature has not been updated in 5 years or more
 2503187495,node,last_update,8-8-2019,Feature has not been updated in 5 years or more
 2503187508,node,last_update,8-8-2019,Feature has not been updated in 5 years or more
 2503187612,node,last_update,8-8-2019,Feature has not been updated in 5 years or more
@@ -258,6 +260,7 @@ osm_id,feat_type,key,value,commentary
 6238835583,node,last_update,21-10-2021,Feature has not been updated in 5 years or more
 6238835929,node,last_update,9-11-2021,Feature has not been updated in 5 years or more
 6441472473,node,last_update,19-7-2021,Feature has not been updated in 5 years or more
+6695902150,node,last_update,25-12-2021,Feature has not been updated in 5 years or more
 6695931635,node,last_update,8-8-2019,Feature has not been updated in 5 years or more
 6695931643,node,last_update,8-8-2019,Feature has not been updated in 5 years or more
 6695935871,node,last_update,8-8-2019,Feature has not been updated in 5 years or more
