@@ -1,6 +1,7 @@
 {
     "sidewalks": [
-        "piste:trailblazed"
+        "piste:trailblazed",
+        "check_date:lit"
     ],
     "crossings": [
         "crossing:priority",
