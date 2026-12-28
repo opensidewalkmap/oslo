@@ -259,15 +259,15 @@
         "area": [
             "yes"
         ],
+        "check_date:lit": [
+            "2026-12-20"
+        ],
         "is_sidepath:of:name": [
             "Kongsveien",
             "Ekebergveien"
         ],
         "area:highway": [
             "footway"
-        ],
-        "check_date:lit": [
-            "2026-12-20"
         ],
         "FIXME": [
             "continue"
@@ -4539,6 +4539,22 @@
         "sidewalk:both:bicycle:signed": [
             "yes"
         ],
+        "check_date:handrail": [
+            "2026-12-27",
+            "2026-09-27",
+            "2026-05-15",
+            "2024-06-19",
+            "2025-11-18",
+            "2026-08-14",
+            "2026-08-17",
+            "2026-08-09",
+            "2026-09-25",
+            "2026-09-13",
+            "2026-10-02",
+            "2026-07-14",
+            "2023-01-09",
+            "2026-12-20"
+        ],
         "source:mtb:name": [
             "terrengsykkel.no",
             "altabjorn"
@@ -4850,6 +4866,10 @@
         "place": [
             "square"
         ],
+        "check_date:lit": [
+            "2023-06-29",
+            "2026-12-20"
+        ],
         "departures_board": [
             "realtime"
         ],
@@ -4945,10 +4965,6 @@
         "platform_lift": [
             "no"
         ],
-        "check_date:lit": [
-            "2023-06-29",
-            "2026-12-20"
-        ],
         "not:name": [
             "Kalbakkveien"
         ],
@@ -5027,21 +5043,6 @@
         ],
         "highway_1": [
             "street_limited"
-        ],
-        "check_date:handrail": [
-            "2026-09-27",
-            "2026-05-15",
-            "2024-06-19",
-            "2025-11-18",
-            "2026-08-14",
-            "2026-08-17",
-            "2026-08-09",
-            "2026-09-25",
-            "2026-09-13",
-            "2026-10-02",
-            "2026-07-14",
-            "2023-01-09",
-            "2026-12-20"
         ],
         "source:access": [
             "https://seeiendom.kartverket.no/eiendom/0301/48/379/0/0"
