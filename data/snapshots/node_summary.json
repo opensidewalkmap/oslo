@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
     "node_name": "Oslo, Norway",
-    "generated_at": "2026-12-28T19:48:31.283917+00:00",
+    "generated_at": "2026-12-29T17:01:31.569121+00:00",
     "themes": {
         "footway_categories": {
             "kind": "categorical",
@@ -634,10 +634,10 @@
             "unknown": 19,
             "unknownPercent": 0.03,
             "invalid": 0,
-            "min": 0.002738,
-            "max": 22.384668,
-            "mean": 4.064733,
-            "median": 3.093771,
+            "min": 0.005476,
+            "max": 22.387406,
+            "mean": 4.067471,
+            "median": 3.096509,
             "bins": [
                 {
                     "label": "0–<2",
@@ -650,35 +650,35 @@
                     "label": "2–<4",
                     "lower": 2.0,
                     "upper": 4.0,
-                    "count": 25459,
+                    "count": 25458,
                     "color": "#35b779"
                 },
                 {
                     "label": "4–<6",
                     "lower": 4.0,
                     "upper": 6.0,
-                    "count": 17344,
+                    "count": 17338,
                     "color": "#21918c"
                 },
                 {
                     "label": "6–<8",
                     "lower": 6.0,
                     "upper": 8.0,
-                    "count": 6131,
+                    "count": 6138,
                     "color": "#31688e"
                 },
                 {
                     "label": "8–<10",
                     "lower": 8.0,
                     "upper": 10.0,
-                    "count": 2137,
+                    "count": 2129,
                     "color": "#443983"
                 },
                 {
                     "label": "10+",
                     "lower": 10.0,
                     "upper": null,
-                    "count": 4285,
+                    "count": 4293,
                     "color": "#440154"
                 }
             ],
