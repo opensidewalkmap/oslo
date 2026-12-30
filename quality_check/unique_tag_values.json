@@ -4508,6 +4508,11 @@
             "yes",
             "no"
         ],
+        "check_date:lit": [
+            "2026-12-29",
+            "2023-06-29",
+            "2026-12-20"
+        ],
         "loc_name": [
             "Banditten",
             "Desperado",
@@ -4865,10 +4870,6 @@
         ],
         "place": [
             "square"
-        ],
-        "check_date:lit": [
-            "2023-06-29",
-            "2026-12-20"
         ],
         "departures_board": [
             "realtime"
